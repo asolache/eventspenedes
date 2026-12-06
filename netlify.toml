@@ -19,7 +19,13 @@
 # reduce y las guarda en caché. Solo las rutas de esta lista: el CDN no sirve
 # de proxy para cualquier imagen. Provisionales, ver assets/espais/README.md.
 [images]
-  remote_images = ["https://albetinoya\\.cat/imatges/.*"]
+  remote_images = [
+    "https://albetinoya\\.cat/imatges/.*",
+    "https://www\\.vilarnau\\.es/sites/default/files/.*",
+    "https://www\\.vallformosa\\.com/wp-content/uploads/.*",
+    "https://canlleo\\.com/wp-content/uploads/.*",
+    "https://paresbalta\\.com/wp-content/uploads/.*",
+  ]
 
 # Cabeceras de seguridad y caché
 [[headers]]

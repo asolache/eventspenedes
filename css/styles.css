@@ -2092,3 +2092,11 @@ body:has(.seleccion:not([hidden])) { padding-bottom: 6.5rem; }
 .perfiles__enlace { display: block; padding: 1rem 1.25rem; border: 1px solid var(--glass-border-hi); border-radius: 12px; color: var(--text-hi); font-weight: 600; text-decoration: none; transition: border-color .2s, color .2s; }
 .perfiles__enlace:hover, .perfiles__enlace:focus-visible { border-color: var(--accent-gold); color: var(--accent-gold); }
 .section--perfiles { padding-block: 0; }
+
+/* PREVIEW de espacios y experiencias nuevos (06/12/2026): marca lo que está en
+   revisión. Se quita con la autorización de cada partner. */
+.preview-nuevo {
+  display: inline-block; margin-left: .4em; padding: .1em .55em; border-radius: 999px;
+  font-size: .72em; letter-spacing: .04em; text-transform: uppercase;
+  background: #fff4d6; color: #7a5200; border: 1px solid #e7c66b; vertical-align: middle;
+}
