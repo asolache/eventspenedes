@@ -57,3 +57,10 @@ su origen:
 Si su web cambia una ruta, la foto desaparece. Cuando lleguen fotos cedidas de
 la visita, se guardan aquí como `albet-i-noya-*.jpg`, se cambia cada `src`, se
 quita el comentario y, cuando no quede ninguna, se borra `[images]`.
+
+## Fotos de las webs de los espacios (Image CDN)
+
+Desde el 07/12/2026, por decisión de Álvaro, la portada muestra fotos de las
+webs de Caves Vilarnau, Vallformosa, Can Lleó y Parés Baltà, servidas desde
+eventspenedes.com con el Image CDN de Netlify (`netlify.toml`, `[images]`).
+No hay permiso escrito: se sustituyen por fotos cedidas en cuanto lleguen.
