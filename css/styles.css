@@ -407,11 +407,8 @@ ul { margin: 0; padding: 0; list-style: none; }
     overflow: hidden;
 }
 @media (min-width: 820px) {
-    .venue { grid-template-columns: 0.9fr 1.1fr; align-items: stretch; }
-    .venue--flip .venue__media { order: 2; }
+    .venue { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); align-items: stretch; }
 }
-
-.venue + .venue { margin-top: 1.25rem; }
 
 .venue__media {
     min-height: 220px;
@@ -1665,6 +1662,66 @@ a.card--ruta:focus-visible { outline: 2px solid var(--accent-gold); outline-offs
     font-weight: 500;
 }
 .venue__web::after { content: "↗"; font-size: 0.85em; }
+
+/* --- Estándar de ficha de espacio ---------------------------------------- */
+/* Cada espacio es UNA tarjeta cerrada: foto principal + texto arriba y su
+   galería dentro, en la franja de abajo. Nada de un espacio queda fuera de
+   su tarjeta, todas van con la foto a la izquierda y entre una y otra hay
+   aire de sobra, así no se confunde dónde acaba una y empieza la siguiente.
+   Para sumar un espacio: copiar un <article class="venue"> entero, con su
+   <ul class="venue__gallery"> dentro, antes de </article>. */
+
+#localizaciones .wrap { counter-reset: espai; }
+.venue {
+    counter-increment: espai;
+    border-top: 3px solid var(--accent-gold);
+    box-shadow: 0 14px 36px rgb(0 0 0 / 0.10);
+}
+.venue + .venue { margin-top: clamp(2.5rem, 6vw, 4rem); }
+
+.venue__media { min-height: 0; overflow: hidden; border-right: 0; border-bottom: 1px solid var(--glass-border); }
+.venue__media img { aspect-ratio: 16 / 10; height: auto; }
+@media (min-width: 820px) {
+    .venue__media { min-height: 340px; border-bottom: 0; border-right: 1px solid var(--glass-border); }
+    .venue__media img { aspect-ratio: auto; height: 100%; }
+}
+
+.venue__body h3 { font-size: clamp(1.45rem, 2.6vw, 1.85rem); margin-bottom: 0.6rem; }
+#localizaciones .venue__tag::before {
+    content: counter(espai, decimal-leading-zero);
+    display: inline-block;
+    margin-right: 0.6rem;
+    padding: 0.1rem 0.45rem;
+    border: 1px solid currentColor;
+    border-radius: 4px;
+    color: var(--accent-gold);
+}
+
+/* La galería, dentro de su tarjeta y a todo el ancho. */
+.venue > .venue__gallery {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    gap: 0.6rem;
+    margin: 0;
+    padding: 0.6rem;
+    list-style: none;
+    background: var(--bg-panel);
+    border-top: 1px solid var(--glass-border);
+}
+.venue > .venue__gallery li { border-radius: var(--radius-sm); }
+.venue > .venue__gallery img { height: clamp(96px, 17vw, 190px); }
+@media (max-width: 559px) {
+    /* En el móvil, la galería se desliza de lado en vez de apilar fotos. */
+    .venue > .venue__gallery {
+        grid-auto-columns: 72%;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+    }
+    .venue > .venue__gallery li { scroll-snap-align: start; }
+    .venue > .venue__gallery img { height: 170px; }
+}
 
 /* Marco para el espacio sin fotografía propia: no se enlazan las imágenes de
    la web del espacio —son suyas y el enlace se rompe el día que las cambien—,
