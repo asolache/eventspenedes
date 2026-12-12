@@ -271,7 +271,7 @@ export const SECCIONES = [
         hint: 'Vale para todo lo que no lleve la suya en los paquetes o los extras. Para un evento concreto se puede pactar otra.' },
       { n: 'comision_tipo', l: 'La comisión general es', t: 'select', op: COMISION_GENERAL, hint: 'Si no se dice, es un porcentaje.' },
       { n: 'precio_neto', l: 'O, en su lugar, precio neto para agencias', t: 'sino', hint: 'Sí si los precios de arriba ya son netos para agencia.' },
-      { n: 'reserva', l: 'Reserva y cancelación', t: 'textarea', hint: 'Señal, plazos, qué pasa si se cancela.' },
+      { n: 'reserva', l: 'Reserva y cancelación', t: 'textarea', max: 6000, hint: 'Señal, plazos, qué pasa si se cancela.' },
       { n: 'tarifa_notas', l: 'Notas de tarifas', t: 'textarea', hint: 'Lo que no cabe arriba, tal cual lo dicen.' },
     ],
   },
