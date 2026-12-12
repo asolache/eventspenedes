@@ -181,7 +181,7 @@ export const SECCIONES = [
       { n: 'desplazamiento', l: 'Desplazamiento', t: 'text', hint: 'Incluido hasta cierta distancia, precio por km, dietas…' },
       { n: 'antelacion', l: 'Antelación para reservar', t: 'text' },
       { n: 'temporada', l: 'Temporada alta y fechas sin disponibilidad', t: 'text' },
-      { n: 'reserva', l: 'Reserva y cancelación', t: 'textarea', hint: 'Señal, plazos, qué pasa si se cancela.' },
+      { n: 'reserva', l: 'Reserva y cancelación', t: 'textarea', max: 6000, hint: 'Señal, plazos, qué pasa si se cancela.' },
       { n: 'comision', l: 'Comisión general para Events Penedès', t: 'number', dec: true, interno: true },
       { n: 'comision_tipo', l: 'La comisión general es', t: 'select', op: COMISION_GENERAL, interno: true },
       { n: 'condiciones_notas', l: 'Notas de tarifas', t: 'textarea', hint: 'Lo que no cabe arriba, tal cual.' },
