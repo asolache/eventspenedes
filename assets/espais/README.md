@@ -21,6 +21,10 @@ una, igual que en `assets/fotos/`.
 | `albet-i-noya-mur-vinyes.jpg` | Muro de piedra con puerta, cipreses y viñas | Confirmada |
 | `albet-i-noya-jardi-taules.jpg` | Mesas redondas en el jardín, a la sombra, con viñas al fondo | Confirmada |
 | `albet-i-noya-taula-capvespre.jpg` | Mesa larga al atardecer ante el muro y las viñas | Confirmada |
+| `maset-espai-josep-massana.jpg` | Espai Josep Massana, audiovisual inmersivo bajo bóveda de ladrillo | Provisional |
+| `maset-bar-de-vins.jpg` | Grupo en las mesas del bar de vinos | Provisional |
+| `maset-tast.jpg` | Cata en una mesa con copas y botellas | Provisional |
+| `maset-botiga.jpg` | Tienda con estanterías de vinos y cavas | Provisional |
 
 Las de Albet i Noya las cedió Virginia Vacarisas por correo el 21/10/2026, en
 respuesta a nuestra petición de fotos «per publicar-les a la nostra web», y
@@ -64,3 +68,8 @@ Desde el 07/12/2026, por decisión de Álvaro, la portada muestra fotos de las
 webs de Caves Vilarnau, Vallformosa, Can Lleó y Parés Baltà, servidas desde
 eventspenedes.com con el Image CDN de Netlify (`netlify.toml`, `[images]`).
 No hay permiso escrito: se sustituyen por fotos cedidas en cuanto lleguen.
+
+Las de Maset salen de la presentación «Enoturisme per a empreses» que nos
+mandó su Centre de Visites el 17/12/2026, para conocer el espacio, no para
+publicar. Son provisionales hasta tener su permiso escrito. Reducidas a
+1600 px como máximo y sin metadatos.
